@@ -12177,5 +12177,94 @@
         "alert": false
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-22T14:43:40.186961-05:00",
+    "tickers": [
+      {
+        "ticker": "AMAT",
+        "price": 299.86,
+        "prev_close": 317.75,
+        "pct_change": -5.63,
+        "alert": true
+      },
+      {
+        "ticker": "NBIS",
+        "price": 93.36,
+        "prev_close": 99.37,
+        "pct_change": -6.05,
+        "alert": true
+      },
+      {
+        "ticker": "UBER",
+        "price": 61.08,
+        "prev_close": 60.42,
+        "pct_change": 1.09,
+        "alert": false
+      },
+      {
+        "ticker": "DASH",
+        "price": 175.22,
+        "prev_close": 175.56,
+        "pct_change": -0.19,
+        "alert": false
+      },
+      {
+        "ticker": "PLD",
+        "price": 129.38,
+        "prev_close": 128.76,
+        "pct_change": 0.48,
+        "alert": false
+      },
+      {
+        "ticker": "QQQ",
+        "price": 668.36,
+        "prev_close": 677.99,
+        "pct_change": -1.42,
+        "alert": false
+      },
+      {
+        "ticker": "COST",
+        "price": 1043.01,
+        "prev_close": 1030.56,
+        "pct_change": 1.21,
+        "alert": false
+      },
+      {
+        "ticker": "IBM",
+        "price": 280.95,
+        "prev_close": 281.44,
+        "pct_change": -0.17,
+        "alert": false
+      },
+      {
+        "ticker": "C",
+        "price": 110.03,
+        "prev_close": 110.65,
+        "pct_change": -0.56,
+        "alert": false
+      },
+      {
+        "ticker": "BLK",
+        "price": 1116.79,
+        "prev_close": 1117.8,
+        "pct_change": -0.09,
+        "alert": false
+      },
+      {
+        "ticker": "RACE",
+        "price": 410,
+        "prev_close": 404.47,
+        "pct_change": 1.37,
+        "alert": false
+      },
+      {
+        "ticker": "WLDN",
+        "price": 75.9,
+        "prev_close": 76.8,
+        "pct_change": -1.17,
+        "alert": false
+      }
+    ]
   }
 ]
